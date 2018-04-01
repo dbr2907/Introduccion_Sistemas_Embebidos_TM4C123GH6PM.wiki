@@ -11,4 +11,4 @@ These codes were created in order to be the basis for every person learning the 
 Each of these codes provides the basic configurations for the most used peripherals and brings a way to test them.
 It is recommended to use the Tiva C development board.
 
-![](http://www.mgsuperlabs.com/958-large_default/tiva-c-series-launchpad-evaluation-kit-ek-tm4c123gxl.jpg)
+![](http://processors.wiki.ti.com/images/3/32/EK-TM4C123GXL.jpg)
